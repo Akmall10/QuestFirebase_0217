@@ -26,27 +26,27 @@ Aplikasi Android berbasis **Jetpack Compose** dan **Material 3** yang terintegra
 
 ### 1. Form Tambah Data (`tambah_data`)
 Form untuk memasukkan data siswa baru ke dalam sistem.
-![Tambah Data](assets/tambah_data.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-17 205835" src="https://github.com/user-attachments/assets/b776d284-14ca-4608-a78b-debff986a3a2" />
 
 ### 2. Dashboard Data (`dashboard_data`)
 Halaman utama yang menampilkan daftar data siswa dari Firebase Firestore.
-![Dashboard Data](assets/dashboard_data.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-17 205841" src="https://github.com/user-attachments/assets/4f1da064-719d-4fa5-801c-313eb41a7071" />
 
 ### 3. Detail Siswa (`detail_siswa`)
 Halaman detail informasi siswa beserta opsi untuk menghapus atau mengedit data.
-![Detail Siswa](assets/detail_siswa.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-17 205847" src="https://github.com/user-attachments/assets/3ab60769-793e-4182-b582-8bf60b9853c6" />
 
 ### 4. Edit Siswa (`edit_siswa`)
 Form untuk mengubah atau memperbarui data siswa yang sudah ada.
-![Edit Siswa](assets/edit_siswa.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-17 205900" src="https://github.com/user-attachments/assets/9cb89cb3-485e-41f2-9140-3611fd1c8d48" />
 
 ### 5. Dashboard Setelah Edit (`dashboard_setelah_edit`)
 Tampilan dashboard terbaru setelah data siswa berhasil diperbarui.
-![Dashboard Setelah Edit](assets/dashboard_setelah_edit.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-17 205924" src="https://github.com/user-attachments/assets/3ec50012-fb29-4177-b49b-8cf7925dfa2d" />
 
 ### 6. Dashboard Setelah Hapus (`dashboard_setelah_hapus`)
 Tampilan dashboard setelah data siswa dihapus dari database.
-![Dashboard Setelah Hapus](assets/dashboard_setelah_hapus.png)
+<img width="1821" height="1068" alt="Screenshot 2026-12-17 205951" src="https://github.com/user-attachments/assets/a5827ff6-be96-47a3-a891-b9dd36257369" />
 
 ---
 
